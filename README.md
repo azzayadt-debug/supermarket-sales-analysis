@@ -38,7 +38,6 @@
 ## Төслийн файлууд
 
 - `SuperStoreUS_analysis.ipynb` — алхамчилсан анализ
-- `SuperStoreUS_analysis.py` — Python скрипт
 - `SuperStoreUS_CV_Project.sql` — PostgreSQL query жишээнүүд
 - `SuperStoreUS_analysis_report.md` — дэлгэрэнгүй үр дүн
 
@@ -53,12 +52,4 @@
 ## Хязгаарлалт
 
 Өгөгдөл 2015 оны эхний зургаан сарыг хамардаг. Иймээс жилийн улирлын нөлөөг дүгнэх боломжгүй.
-Үр дүн нь ажиглалтын анализ болохоос шалтгаан-үр дагаврыг нотлохгүй.
 
-## Дахин ажиллуулах
-
-1. Kaggle эх сурвалжаас CSV-г татна.
-2. Сангуудыг суулгана:
-
-   ```bash
-   pip install pandas scipy
